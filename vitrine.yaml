@@ -1,0 +1,80 @@
+profile:
+  name: "Dom Rodriguez"
+  handle: "shymega"
+  hero_title: "DOM RODRIGUEZ"
+  hero_subtitle: "Open-source software developer. Amateur photographer."
+  hero_url: "https://dom.rodriguez.org.uk"
+  hero_cta: "dom.rodriguez.org.uk"
+  bio: >-
+    Hi, I'm Dom, an open-source software developer based in Hampshire, UK. I'm
+    currently working on [DeckCheatz](https://github.com/DeckCheatz), learning
+    C++, and scratching the surface of embedded programming. I'm looking to
+    collaborate on [Input Leap](https://github.com/Input-Leap).
+
+    All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk),
+    and I ramble occasionally at [blog.shymega.org.uk](https://blog.shymega.org.uk).
+  links:
+    - label: "Twitter"
+      slug: "twitter"
+      url: "https://twitter.com/shymega_"
+      icon: "twitter"
+    - label: "LinkedIn"
+      slug: "linkedin"
+      url: "https://linkedin.com/in/shymega"
+      icon: "linkedin"
+    - label: "dev.to"
+      slug: "devto"
+      url: "https://dev.to/shymega"
+      icon: "devto"
+    - label: "YouTube"
+      slug: "youtube"
+      url: "https://www.youtube.com/c/shymega"
+      icon: "youtube"
+    - label: "RSS"
+      slug: "rss"
+      url: "https://blog.shymega.org.uk/index.xml"
+      icon: "rss"
+
+theme:
+  dark_preset: catppuccin-mocha
+  light_preset: catppuccin-latte
+
+github:
+  username: "shymega"
+  orgs:
+    - "DeckCheatz"
+  exclude_owners:
+    - "shymega"
+    - "DeckCheatz"
+  max_items: 5
+  contributions_window_days: 365
+  sponsors_url: "https://github.com/sponsors/shymega"
+
+haberdasher:
+  enabled: false
+
+projects:
+  - repo: DeckCheatz/wemod-launcher
+    language: Python
+  - repo: DeckCheatz/DeckCheatz
+    language: Python
+  - repo: shymega/scrob
+    language: Rust
+  - repo: shymega/Inuus
+    language: Rust
+  - repo: shymega/OPL-VM
+    language: Rust
+
+feeds:
+  blog:
+    enabled: true
+    title: "Blog"
+    url: "https://blog.shymega.org.uk/index.xml"
+    site_url: "https://blog.shymega.org.uk"
+    max_items: 5
+
+twitch:
+  enabled: false
+
+output:
+  asset_base_url: "assets/generated"
