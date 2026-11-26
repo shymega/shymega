@@ -1,46 +1,65 @@
-<h1 align="center">Hi 👋, I'm Dom R</h1>
-<h3 align="center">An emerging software engineer, passionate about building customer-centric software, automating system operations, and exploring electronics.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shymega&label=Profile%20views&color=0e75b6&style=flat" alt="shymega" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shymega" alt="shymega" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/shymega_" target="blank"><img src="https://img.shields.io/twitter/follow/shymega_?logo=twitter&style=for-the-badge" alt="shymega_" /></a> </p>
-
-- 🔭 I’m currently working on [DeckCheatz](https://github.com/DeckCheatz)
-
-- 🌱 I’m currently learning **C++ and scratching up on embedded programming**
-
-- 👯 I’m looking to collaborate on [Input Leap](https://github.com/Input-Leap)
-
-- 👨‍💻 All of my projects are available at [https://dom.rodriguez.org.uk](https://dom.rodriguez.org.uk)
-
-- 📝 Sometimes I ramble on at [https://blog.shymega.org.uk](https://blog.shymega.org.uk)
-
-- 📫 How to reach me **shymega AT shymega DOT org DOT uk**
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/shymega" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="shymega" height="30" width="40" /></a>
-<a href="https://twitter.com/shymega_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shymega_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/shymega" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shymega" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/shymega" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="shymega" height="30" width="40" /></a>
-<a href="/https://blog.shymega.org.uk/index.xml" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://blog.shymega.org.uk/index.xml" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://dom.rodriguez.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/hero-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/hero-light.svg" alt="DOM RODRIGUEZ" width="840"></picture></a>
+</p>
+<p align="center">
+  <a href="https://twitter.com/shymega_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-twitter-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-twitter-light.svg" alt="Twitter"></picture></a>
+  <a href="https://linkedin.com/in/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://dev.to/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-devto-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-devto-light.svg" alt="dev.to"></picture></a>
+  <a href="https://www.youtube.com/c/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-youtube-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-youtube-light.svg" alt="YouTube"></picture></a>
+  <a href="https://blog.shymega.org.uk/index.xml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-rss-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/nav-rss-light.svg" alt="RSS"></picture></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://clojure.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Clojure_logo.svg" alt="clojure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://elixir-lang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elixir-lang/elixir-lang-icon.svg" alt="elixir" width="40" height="40"/> </a> <a href="https://www.erlang.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/erlang/erlang-official.svg" alt="erlang" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+Hi, I'm Dom, an open-source software developer based in Hampshire, UK. I'm currently working on [DeckCheatz](https://github.com/DeckCheatz), learning C++, and scratching the surface of embedded programming. I'm looking to collaborate on [Input Leap](https://github.com/Input-Leap).
+All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), and I ramble occasionally at [blog.shymega.org.uk](https://blog.shymega.org.uk).
 
+<p align="center">
+  <a href="https://github.com/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/stats-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/stats-light.svg" alt="GitHub statistics" width="840"></picture></a>
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/shymega"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="shymega" /></a><a href="https://ko-fi.com/shymega"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="shymega" /></a></p><br><br>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-projects-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-projects-light.svg" alt="Projects" width="840"></picture>
+</p>
 
+<p align="center">
+  <a href="https://github.com/DeckCheatz/wemod-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-wemod-launcher-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-wemod-launcher-light.svg" alt="Wemod Launcher" width="408"></picture></a>
+  <a href="https://github.com/DeckCheatz/DeckCheatz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-deckcheatz-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-deckcheatz-light.svg" alt="DeckCheatz" width="408"></picture></a>
+  <a href="https://github.com/shymega/scrob"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-scrob-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-scrob-light.svg" alt="Scrob" width="408"></picture></a>
+  <a href="https://github.com/shymega/Inuus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-inuus-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-inuus-light.svg" alt="Inuus" width="408"></picture></a>
+  <a href="https://github.com/shymega/OPL-VM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-opl-vm-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/project-opl-vm-light.svg" alt="OPL-VM" width="408"></picture></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shymega&show_icons=true&locale=en&layout=compact" alt="shymega" /></p>
+<p align="center">
+  <a href="https://github.com/sponsors/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/sponsors-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/sponsors-light.svg" alt="Sponsor on GitHub" width="840"></picture></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shymega&show_icons=true&locale=en" alt="shymega" /></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-contributions-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-contributions-light.svg" alt="Community Contributions" width="840"></picture>
+</p>
 
+- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (1 day ago) - Nix Packages collection & NixOS
+- [**neeml/omni_nntpd**](https://github.com/neeml/omni_nntpd) (2 days ago) - [EXPERIMENTAL] NNTP meets the world of BEAMs.
+- [**vaxrs-sdk/vaxrs-sdk**](https://github.com/vaxrs-sdk/vaxrs-sdk) (3 days ago) - A Rust set of tools/libraries for interacting with XR/AR/VR devices on multiple platforms.
+- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (3 days ago)
+- [**Android-Boot-Manager/abm_git_update_bot**](https://github.com/Android-Boot-Manager/abm_git_update_bot) (3 days ago) - Git bot for Android Boot Manager Telegram, backed by AWS.
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-starred-light.svg" alt="Starred" width="840"></picture>
+</p>
+
+- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 12,989` - OSS-Fuzz - continuous fuzzing for open source software.
+- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 61,215` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 357` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
+- [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 244` - NT-like POSIX-compatible operating system
+- [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 566` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
+
+<p align="center">
+  <a href="https://blog.shymega.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-blog-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/b8f7bd26734ac2cdb9daaf71600834f963795a3d/section-blog-light.svg" alt="Blog" width="840"></picture></a>
+</p>
+
+- **[My thoughts on Cosmo Communicator OTA availability](https://c365dbea.blog-live-shymega-org-uk.pages.dev/posts/thoughts-cosmo-ota/)** · `1 min read` (3 years ago)
+- **[My work with Planet Computers, and why: Pt 1](https://c365dbea.blog-live-shymega-org-uk.pages.dev/posts/my-work-with-planet-computers-and-why-pt-1/)** · `1 min read` (3 years ago)
+- **[Experiments in Cloud Gaming: Pt 1](https://c365dbea.blog-live-shymega-org-uk.pages.dev/posts/cloud-gaming-intro-pt-1/)** · `1 min read` (6 years ago)
+- **[Seizure prediction: v1](https://c365dbea.blog-live-shymega-org-uk.pages.dev/posts/seizure-prediction-v1/)** · `1 min read` (7 years ago)
+- **[About](https://c365dbea.blog-live-shymega-org-uk.pages.dev/about/)** · `1 min read` (8 years ago)
+
+<p align="center"><sub>Crafted with <a href="https://github.com/flexiondotorg/flexiondotorg/tree/main/cmd/vitrine">Vitrine</a></sub></p>
