@@ -46,11 +46,11 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/fda7e9d0fb5f34be19a10bfdf47e9003124f41e0/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/fda7e9d0fb5f34be19a10bfdf47e9003124f41e0/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
-- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 12,994` - OSS-Fuzz - continuous fuzzing for open source software.
-- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 61,670` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 360` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
-- [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 244` - NT-like POSIX-compatible operating system
-- [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 600` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
+- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 12,996` - OSS-Fuzz - continuous fuzzing for open source software.
+- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 61,729` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 362` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
+- [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 245` - NT-like POSIX-compatible operating system
+- [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 602` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
 
 <p align="center">
   <a href="https://blog.shymega.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/fda7e9d0fb5f34be19a10bfdf47e9003124f41e0/section-blog-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/fda7e9d0fb5f34be19a10bfdf47e9003124f41e0/section-blog-light.svg" alt="Blog" width="840"></picture></a>
