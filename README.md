@@ -36,21 +36,21 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f24501904379424569ae2abbf54034628ac496da/section-contributions-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f24501904379424569ae2abbf54034628ac496da/section-contributions-light.svg" alt="Community Contributions" width="840"></picture>
 </p>
 
-- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (today)
-- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (1 day ago) - Nix Packages collection & NixOS
-- [**neeml/omni_nntpd**](https://github.com/neeml/omni_nntpd) (3 days ago) - [EXPERIMENTAL] NNTP meets the world of BEAMs.
-- [**vaxrs-sdk/vaxrs-sdk**](https://github.com/vaxrs-sdk/vaxrs-sdk) (5 days ago) - A Rust set of tools/libraries for interacting with XR/AR/VR devices on multiple platforms.
-- [**Android-Boot-Manager/abm_git_update_bot**](https://github.com/Android-Boot-Manager/abm_git_update_bot) (5 days ago) - Git bot for Android Boot Manager Telegram, backed by AWS.
+- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (1 day ago)
+- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (2 days ago) - Nix Packages collection & NixOS
+- [**neeml/omni_nntpd**](https://github.com/neeml/omni_nntpd) (4 days ago) - [EXPERIMENTAL] NNTP meets the world of BEAMs.
+- [**vaxrs-sdk/vaxrs-sdk**](https://github.com/vaxrs-sdk/vaxrs-sdk) (6 days ago) - A Rust set of tools/libraries for interacting with XR/AR/VR devices on multiple platforms.
+- [**Android-Boot-Manager/abm_git_update_bot**](https://github.com/Android-Boot-Manager/abm_git_update_bot) (6 days ago) - Git bot for Android Boot Manager Telegram, backed by AWS.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f24501904379424569ae2abbf54034628ac496da/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f24501904379424569ae2abbf54034628ac496da/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
-- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 12,995` - OSS-Fuzz - continuous fuzzing for open source software.
-- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 61,831` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 365` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
+- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 12,996` - OSS-Fuzz - continuous fuzzing for open source software.
+- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 61,923` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 366` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
 - [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 245` - NT-like POSIX-compatible operating system
-- [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 606` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
+- [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 610` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
 
 <p align="center">
   <a href="https://blog.shymega.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f24501904379424569ae2abbf54034628ac496da/section-blog-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f24501904379424569ae2abbf54034628ac496da/section-blog-light.svg" alt="Blog" width="840"></picture></a>
