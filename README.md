@@ -1,65 +1,59 @@
 <p align="center">
-  <a href="https://dom.rodriguez.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/hero-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/hero-light.svg" alt="DOM RODRIGUEZ" width="840"></picture></a>
+  <a href="https://dom.rodriguez.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/hero-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/hero-light.svg" alt="DOM RODRIGUEZ" width="840"></picture></a>
 </p>
 <p align="center">
-  <a href="https://twitter.com/shymega_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-twitter-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-twitter-light.svg" alt="Twitter"></picture></a>
-  <a href="https://linkedin.com/in/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-linkedin-light.svg" alt="LinkedIn"></picture></a>
-  <a href="https://dev.to/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-devto-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-devto-light.svg" alt="dev.to"></picture></a>
-  <a href="https://www.youtube.com/c/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-youtube-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-youtube-light.svg" alt="YouTube"></picture></a>
-  <a href="https://blog.shymega.org.uk/index.xml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-rss-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/nav-rss-light.svg" alt="RSS"></picture></a>
+  <a href="https://twitter.com/shymega_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-twitter-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-twitter-light.svg" alt="Twitter"></picture></a>
+  <a href="https://linkedin.com/in/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://dev.to/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-devto-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-devto-light.svg" alt="dev.to"></picture></a>
+  <a href="https://www.youtube.com/c/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-youtube-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-youtube-light.svg" alt="YouTube"></picture></a>
+  <a href="https://blog.shymega.org.uk/index.xml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-rss-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/nav-rss-light.svg" alt="RSS"></picture></a>
 </p>
 
 Hi, I'm Dom, an open-source software developer based in Hampshire, UK. I'm currently working on [DeckCheatz](https://github.com/DeckCheatz), learning C++, and scratching the surface of embedded programming. I'm looking to collaborate on [Input Leap](https://github.com/Input-Leap).
 All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), and I ramble occasionally at [blog.shymega.org.uk](https://blog.shymega.org.uk).
 
 <p align="center">
-  <a href="https://github.com/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/stats-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/stats-light.svg" alt="GitHub statistics" width="840"></picture></a>
+  <a href="https://github.com/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/stats-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/stats-light.svg" alt="GitHub statistics" width="840"></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-projects-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-projects-light.svg" alt="Projects" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-projects-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-projects-light.svg" alt="Projects" width="840"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DeckCheatz/wemod-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-wemod-launcher-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-wemod-launcher-light.svg" alt="Wemod Launcher" width="408"></picture></a>
-  <a href="https://github.com/DeckCheatz/DeckCheatz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-deckcheatz-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-deckcheatz-light.svg" alt="DeckCheatz" width="408"></picture></a>
-  <a href="https://github.com/shymega/scrob"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-scrob-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-scrob-light.svg" alt="Scrob" width="408"></picture></a>
-  <a href="https://github.com/shymega/Inuus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-inuus-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-inuus-light.svg" alt="Inuus" width="408"></picture></a>
-  <a href="https://github.com/shymega/OPL-VM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-opl-vm-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/project-opl-vm-light.svg" alt="OPL-VM" width="408"></picture></a>
+  <a href="https://github.com/DeckCheatz/wemod-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-wemod-launcher-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-wemod-launcher-light.svg" alt="Wemod Launcher" width="408"></picture></a>
+  <a href="https://github.com/DeckCheatz/DeckCheatz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-deckcheatz-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-deckcheatz-light.svg" alt="DeckCheatz" width="408"></picture></a>
+  <a href="https://github.com/shymega/scrob"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-scrob-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-scrob-light.svg" alt="Scrob" width="408"></picture></a>
+  <a href="https://github.com/shymega/Inuus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-inuus-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-inuus-light.svg" alt="Inuus" width="408"></picture></a>
+  <a href="https://github.com/shymega/OPL-VM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-opl-vm-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/project-opl-vm-light.svg" alt="OPL-VM" width="408"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sponsors/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/sponsors-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/sponsors-light.svg" alt="Sponsor on GitHub" width="840"></picture></a>
+  <a href="https://github.com/sponsors/shymega"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/sponsors-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/sponsors-light.svg" alt="Sponsor on GitHub" width="840"></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-releases-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-releases-light.svg" alt="Recent Releases" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-contributions-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-contributions-light.svg" alt="Community Contributions" width="840"></picture>
 </p>
 
-- [**shymega/RSSingle**](https://github.com/shymega/RSSingle) ([`v1.0.0`](https://github.com/shymega/RSSingle/releases/tag/v1.0.0), 4 years ago) - Merge multiple feeds (RSS/Atom/JSON) into a single RSS feed.
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-contributions-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-contributions-light.svg" alt="Community Contributions" width="840"></picture>
-</p>
-
+- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (today) - Nix Packages collection & NixOS
+- [**pine64/OpenPineBuds**](https://github.com/pine64/OpenPineBuds) (today) - Community maintained firmware for PineBuds Pro
+- [**Win2K-for-Unix/hypr-dotw2k**](https://github.com/Win2K-for-Unix/hypr-dotw2k) (today) - Windows 2000-like theme for Hyprland, emulating the look & feel back in the day...
 - [**neeml/omni_nntpd**](https://github.com/neeml/omni_nntpd) (today) - [EXPERIMENTAL] NNTP meets the world of BEAMs.
-- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (1 day ago) - Nix Packages collection & NixOS
-- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (2 days ago)
-- [**flathub/flathub**](https://github.com/flathub/flathub) (1 week ago) - Issue tracker and new submissions
-- [**wheaney/breezy-desktop**](https://github.com/wheaney/breezy-desktop) (1 week ago) - XR productivity and gaming applications for Linux
+- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (4 days ago)
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-starred-light.svg" alt="Starred" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
 - [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 13,002` - OSS-Fuzz - continuous fuzzing for open source software.
-- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 63,079` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 380` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
+- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 63,259` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 390` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
 - [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 246` - NT-like POSIX-compatible operating system
-- [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 655` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
+- [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 656` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
 
 <p align="center">
-  <a href="https://blog.shymega.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-blog-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/f53bac383a66f43c67b032c4d362fa9d6146da3a/section-blog-light.svg" alt="Blog" width="840"></picture></a>
+  <a href="https://blog.shymega.org.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-blog-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/6d290f9a4ea6d8333b88bea36c00da06fc7922cb/section-blog-light.svg" alt="Blog" width="840"></picture></a>
 </p>
 
 - **[My thoughts on Cosmo Communicator OTA availability](https://c365dbea.blog-live-shymega-org-uk.pages.dev/posts/thoughts-cosmo-ota/)** · `1 min read` (3 years ago)
