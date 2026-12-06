@@ -37,7 +37,7 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
 </p>
 
 - [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (today) - Nix Packages collection & NixOS
-- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (4 days ago)
+- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (5 days ago)
 - [**flathub/flathub**](https://github.com/flathub/flathub) (1 week ago) - Issue tracker and new submissions
 - [**wheaney/breezy-desktop**](https://github.com/wheaney/breezy-desktop) (2 weeks ago) - XR productivity and gaming applications for Linux
 - [**wheaney/XRLinuxDriver**](https://github.com/wheaney/XRLinuxDriver) (2 weeks ago) - Linux service for interacting with XR devices
@@ -46,9 +46,9 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/2e43841a144c4eb6620b066fcd11b34df912b395/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/2e43841a144c4eb6620b066fcd11b34df912b395/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
-- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 13,004` - OSS-Fuzz - continuous fuzzing for open source software.
-- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 63,370` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 393` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
+- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 13,002` - OSS-Fuzz - continuous fuzzing for open source software.
+- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 63,448` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 394` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
 - [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 246` - NT-like POSIX-compatible operating system
 - [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 659` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
 
