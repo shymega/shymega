@@ -37,19 +37,19 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
 </p>
 
 - [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (today)
-- [**neeml/exchanger**](https://github.com/neeml/exchanger) (today) - [EXPERIMENTAL] Exchange to open standards proxy, written in Rust.
+- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (today) - Nix Packages collection & NixOS
+- [**Cosmo-CoDiOS/CoDiOS**](https://github.com/Cosmo-CoDiOS/CoDiOS) (1 day ago) - CoDiOS. An alternative firmware for the Cosmo Communicator. Feel free to help out, and bear in mind, it's a highly experimental firmware, and still in the early stages.
+- [**neeml/exchanger**](https://github.com/neeml/exchanger) (1 day ago) - [EXPERIMENTAL] Exchange to open standards proxy, written in Rust.
 - [**basingstoke-repair-network/brn-repair-slideshow**](https://github.com/basingstoke-repair-network/brn-repair-slideshow) (1 day ago)
-- [**ObamaPhony/node-app**](https://github.com/ObamaPhony/node-app) (1 day ago)
-- [**Android-Boot-Manager/abm_git_update_bot**](https://github.com/Android-Boot-Manager/abm_git_update_bot) (1 day ago) - Git bot for Android Boot Manager Telegram, backed by AWS.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/e2dd6361b1afc527c3834566731529cb1b2868ca/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/e2dd6361b1afc527c3834566731529cb1b2868ca/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
-- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 13,013` - OSS-Fuzz - continuous fuzzing for open source software.
-- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 63,911` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 404` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
-- [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 246` - NT-like POSIX-compatible operating system
+- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 13,015` - OSS-Fuzz - continuous fuzzing for open source software.
+- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 63,991` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 405` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
+- [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 247` - NT-like POSIX-compatible operating system
 - [**FrigadeHQ/hob**](https://github.com/FrigadeHQ/hob) · `★ 664` - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
 
 <p align="center">
