@@ -53,9 +53,9 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
 </p>
 
 - [**DeterminateSystems/nix-src**](https://github.com/DeterminateSystems/nix-src) · `★ 102` - Determinate Nix is the golden path for Nix, for teams of any size.
-- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 13,049` - OSS-Fuzz - continuous fuzzing for open source software.
-- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 66,087` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 466` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
+- [**google/oss-fuzz**](https://github.com/google/oss-fuzz) · `★ 13,050` - OSS-Fuzz - continuous fuzzing for open source software.
+- [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) · `★ 66,127` - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [**daryan044/tessera-linux**](https://github.com/daryan044/tessera-linux) · `★ 467` - Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.
 - [**maharmstone/moxnox**](https://github.com/maharmstone/moxnox) · `★ 249` - NT-like POSIX-compatible operating system
 
 <p align="center">
