@@ -37,19 +37,19 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
 </p>
 
 - [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (today) - Nix Packages collection & NixOS
-- [**pine64/OpenPineBuds**](https://github.com/pine64/OpenPineBuds) (today) - Community maintained firmware for PineBuds Pro
+- [**pine64/OpenPineBuds**](https://github.com/pine64/OpenPineBuds) (1 day ago) - Community maintained firmware for PineBuds Pro
 - [**Win2K-for-Unix/hypr-dotw2k**](https://github.com/Win2K-for-Unix/hypr-dotw2k) (1 day ago) - Windows 2000-like theme for Hyprland, emulating the look & feel back in the day...
-- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (3 days ago)
-- [**neeml/omni_nntpd**](https://github.com/neeml/omni_nntpd) (3 days ago) - [EXPERIMENTAL] NNTP meets the world of BEAMs.
+- [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (4 days ago)
+- [**neeml/omni_nntpd**](https://github.com/neeml/omni_nntpd) (4 days ago) - [EXPERIMENTAL] NNTP meets the world of BEAMs.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/68f1ee06c106658eb09839cc013928c92884ebe7/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/68f1ee06c106658eb09839cc013928c92884ebe7/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
-- [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) · `★ 25,110` - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) · `★ 25,214` - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 - [**sibo999/pelletier-post-office**](https://github.com/sibo999/pelletier-post-office) · `★ 1` - Sherfield-on-Loddon Post Office & Gift Shop website
-- [**landstrip/landstrip**](https://github.com/landstrip/landstrip) · `★ 106` - Run a command with restricted file and network access
-- [**xyproto/tinyhat**](https://github.com/xyproto/tinyhat) · `★ 401` - Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.
+- [**landstrip/landstrip**](https://github.com/landstrip/landstrip) · `★ 107` - Run a command with restricted file and network access
+- [**xyproto/tinyhat**](https://github.com/xyproto/tinyhat) · `★ 406` - Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.
 - [**nix-community/srvos**](https://github.com/nix-community/srvos) · `★ 1,046` - NixOS profiles for servers [maintainer=@numtide]
 
 <p align="center">
