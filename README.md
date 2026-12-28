@@ -36,17 +36,17 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/04190d52a0c0857bf602b2ff540f19ed5ea028c7/section-contributions-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/04190d52a0c0857bf602b2ff540f19ed5ea028c7/section-contributions-light.svg" alt="Community Contributions" width="840"></picture>
 </p>
 
-- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (today) - Nix Packages collection & NixOS
 - [**Win2K-for-Unix/hypr-dotw2k**](https://github.com/Win2K-for-Unix/hypr-dotw2k) (today) - Windows 2000-like theme for Hyprland, emulating the look & feel back in the day...
+- [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) (1 day ago) - Nix Packages collection & NixOS
 - [**basingstoke-repair-network/apex-site-basingstoke.repair**](https://github.com/basingstoke-repair-network/apex-site-basingstoke.repair) (1 day ago)
-- [**pine64/OpenPineBuds**](https://github.com/pine64/OpenPineBuds) (2 days ago) - Community maintained firmware for PineBuds Pro
+- [**pine64/OpenPineBuds**](https://github.com/pine64/OpenPineBuds) (3 days ago) - Community maintained firmware for PineBuds Pro
 - [**debauchee/barrier-wiki**](https://github.com/debauchee/barrier-wiki) (3 days ago) - For PRs to Barrier's Wiki
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/04190d52a0c0857bf602b2ff540f19ed5ea028c7/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/04190d52a0c0857bf602b2ff540f19ed5ea028c7/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
-- [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) · `★ 25,693` - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) · `★ 25,751` - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 - [**sibo999/pelletier-post-office**](https://github.com/sibo999/pelletier-post-office) · `★ 1` - Sherfield-on-Loddon Post Office & Gift Shop website
 - [**landstrip/landstrip**](https://github.com/landstrip/landstrip) · `★ 107` - Run a command with restricted file and network access
 - [**xyproto/tinyhat**](https://github.com/xyproto/tinyhat) · `★ 427` - Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.
