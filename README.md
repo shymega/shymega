@@ -46,7 +46,7 @@ All of my projects are at [dom.rodriguez.org.uk](https://dom.rodriguez.org.uk), 
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shymega/shymega/0f422d2e1b3e1a9cbe4823174e0b665f98db1229/section-starred-dark.svg"><img src="https://raw.githubusercontent.com/shymega/shymega/0f422d2e1b3e1a9cbe4823174e0b665f98db1229/section-starred-light.svg" alt="Starred" width="840"></picture>
 </p>
 
-- [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) · `★ 26,130` - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) · `★ 26,187` - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 - [**sibo999/pelletier-post-office**](https://github.com/sibo999/pelletier-post-office) · `★ 1` - Sherfield-on-Loddon Post Office & Gift Shop website
 - [**landstrip/landstrip**](https://github.com/landstrip/landstrip) · `★ 107` - Run a command with restricted file and network access
 - [**xyproto/tinyhat**](https://github.com/xyproto/tinyhat) · `★ 432` - Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.
